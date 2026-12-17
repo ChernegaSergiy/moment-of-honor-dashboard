@@ -33,7 +33,7 @@ Configuration (the CMS API URL) happens once, in the browser, on first load.
 
 ## Cross-origin setup (Worker configuration)
 
-The dashboard and `moment-of-honor-cms` normally run on different origins (e.g. `*.pages.dev` and `*.workers.dev`), so this is a cross-origin setup. `moment-of-honor-cms` supports this directly — see its README's ["Cross-origin clients (CORS)"](https://github.com/ChernegaSergiy/moment-of-honor-cms#cross-origin-clients-cors) section — as long as the Worker is configured to allow it:
+The dashboard and `moment-of-honor-cms` normally run on different origins (e.g. `*.pages.dev` and `*.workers.dev`), so this is a cross-origin setup. `moment-of-honor-cms` supports this directly — see its README's ["Cross-origin clients (CORS)"](https://github.com/khvylyna/moment-of-honor-cms#cross-origin-clients-cors) section — as long as the Worker is configured to allow it:
 
 1. Deploy this dashboard and note its URL (e.g. `https://moment-of-honor-dashboard.pages.dev`).
 2. In `moment-of-honor-cms`'s `wrangler.toml`, add that origin to `ALLOWED_ORIGINS` (comma-separated if there's more than one, e.g. a custom domain and a `*.pages.dev` preview URL).
