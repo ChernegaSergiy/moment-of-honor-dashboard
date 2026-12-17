@@ -17,6 +17,6 @@
   },
   "dependencies": {
     "@picocss/pico": "^2.1.1",
-    "svelte-dnd-action": "^0.9.81"
+    "svelte-dnd-action": "^0.9.82"
   }
 }
