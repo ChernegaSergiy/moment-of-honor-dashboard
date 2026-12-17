@@ -2,7 +2,7 @@
 
 # Moment of Honor Dashboard
 
-A small author-facing dashboard for the [`moment-of-honor-cms`](https://github.com/ChernegaSergiy/moment-of-honor-cms) API: sign in with GitHub, create/edit/delete posts and stories, and upload media.
+A small author-facing dashboard for the [`moment-of-honor-cms`](https://github.com/khvylyna/moment-of-honor-cms) API: sign in with GitHub, create/edit/delete posts and stories, and upload media.
 
 The CMS API is intentionally UI-less — it's a serverless backend, not a product. This repository is a from-scratch, single-purpose client for it.
 
