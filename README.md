@@ -20,7 +20,7 @@ The CMS API is intentionally UI-less — it's a serverless backend, not a produc
 
 ## Deploy
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/ChernegaSergiy/moment-of-honor-dashboard)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/khvylyna/moment-of-honor-dashboard)
 
 When deploying manually to Cloudflare Workers, you can use Wrangler:
 
