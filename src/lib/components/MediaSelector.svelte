@@ -90,7 +90,7 @@
       {#each dndItems as item (item.id)}
         <div>
           <div class="media-item">
-            <img src="https://raw.githubusercontent.com/ChernegaSergiy/moment-of-honor-content/main/{item.id}" alt="media" draggable="false" />
+            <img src="https://raw.githubusercontent.com/khvylyna/moment-of-honor-content/main/{item.id}" alt="media" draggable="false" />
           </div>
           <div class="media-controls">
             <button type="button" class="secondary outline" style="color: var(--pico-del-color); border-color: var(--pico-del-color);" onclick={() => removeMediaByPath(item.id)}>Remove</button>
@@ -134,7 +134,7 @@
               onkeydown={(e) => e.key === 'Enter' && toggleMediaSelection(path)}
               style="cursor: pointer;"
             >
-              <img src="https://raw.githubusercontent.com/ChernegaSergiy/moment-of-honor-content/main/{path}" alt="gallery item" loading="lazy" />
+              <img src="https://raw.githubusercontent.com/khvylyna/moment-of-honor-content/main/{path}" alt="gallery item" loading="lazy" />
               {#if mediaPaths.includes(path)}
                 <div class="selected-overlay">✓</div>
               {/if}
