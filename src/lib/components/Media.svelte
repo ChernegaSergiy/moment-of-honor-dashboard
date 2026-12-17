@@ -105,7 +105,7 @@
     {#each availableMedia as path}
       <article class="media-card">
         <div class="img-container">
-          <img src="https://raw.githubusercontent.com/ChernegaSergiy/moment-of-honor-content/main/{path}" alt="media" loading="lazy" />
+          <img src="https://raw.githubusercontent.com/khvylyna/moment-of-honor-content/main/{path}" alt="media" loading="lazy" />
         </div>
         <footer>
           <div class="filename" title={path}>{path.split('/').pop()}</div>
